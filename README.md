@@ -1,10 +1,10 @@
 # Deploy-a-Web-App-with-CodeDeploy
 I will demonstrate launch a deployment environment using AWS CloudFormation. Write deployment scripts to automate deployment commands. Deploy your web app with CodeDeploy and see it live! Implement a disaster recovery technique, roll back a deployment ! As part of a CI/CD pipeline, CodeDeploy makes software releases faster, more consistent.
-<img src="https://cdn.prod.website-files.com/677c400686e724409a5a7409/6790ad949cf622dc8dcd9fe4_nextwork-logo-leather.svg" alt="NextWork" width="300" />
+
 
 # Deploy a Web App with CodeDeploy
 
-**Project Link:** [View Project](http://learn.nextwork.org/projects/aws-devops-codedeploy-updated)
+
 
 **Author:** Darryl Brown  
 **Email:** darrylbrown1991@gmail.com
